@@ -1,0 +1,20 @@
+name = "cf-ai-diabetes-coach"
+main = "src/index.ts"
+compatibility_date = "2025-03-01"
+
+[ai]
+binding = "AI"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "diabetes-coach-db"
+database_id = "99a791b0-d819-41c9-82ac-e7be59a9fa7d"
+
+[durable_objects]
+bindings = [
+  { name = "CHAT_SESSION", class_name = "ChatSession" }
+]
+
+[[migrations]]
+tag = "v1"
+new_classes = ["ChatSession"]
